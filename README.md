@@ -87,3 +87,10 @@ The pure rendering function in `src/render.rs` takes a closure for the dark-modu
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/d1d7536a7c3ec194d9d4
+- 📝 dev.to: https://dev.to/sendotltd/a-150-line-rust-cli-that-renders-qr-codes-in-your-terminal-half-block-characters-pack-two-modules-1jei
+<!-- /sen-publish:links -->
